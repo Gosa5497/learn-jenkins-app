@@ -35,3 +35,4 @@ pipeline {
         }
     }
 }
+what is multistage pipeline in jenkins?A multistage pipeline in Jenkins is a way to define and automate the various stages of a software development lifecycle, such as building, testing, and deploying applications. It allows you to break down the
